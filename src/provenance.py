@@ -1,3 +1,5 @@
+import subprocess
+
 def git_sha():
     result = subprocess.run(
             [
